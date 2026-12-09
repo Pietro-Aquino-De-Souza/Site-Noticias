@@ -1,0 +1,28 @@
+Fotos de exemplo (uploads/exemplo-01.jpg a exemplo-20.jpg)
+Origem: Unsplash (https://unsplash.com). A Licença Unsplash permite uso gratuito, inclusive comercial,
+sem obrigação de dar crédito. Não é permitido vender as fotos sem alteração nem montar um serviço
+concorrente de fotos com elas. Para ver a página e o autor de cada foto, busque o código abaixo em
+https://unsplash.com ou abra https://images.unsplash.com/<código>.
+
+As fotos são ilustrativas e não mostram os fatos das notícias (que também são fictícias).
+
+exemplo-01.jpg  Feira do produtor ............................ photo-1485637701894-09ad422f6de6
+exemplo-02.jpg  Mutirão de limpeza ........................... photo-1635691315495-ff39debe5764
+exemplo-03.jpg  Orla do lago ................................. photo-1788028398563-ac53cd56c64c
+exemplo-04.jpg  Unidades de saúde ............................ photo-1611694449252-02453c27856a
+exemplo-05.jpg  Contrabando de cigarros ...................... photo-1778103617525-76877c583fa5
+exemplo-06.jpg  Acidente de moto ............................. photo-1558980664-769d59546b3d
+exemplo-07.jpg  Golpe do falso parente ....................... photo-1592890288564-76628a30a657
+exemplo-08.jpg  Hortas comunitárias .......................... photo-1775568109786-18598bf7b294
+exemplo-09.jpg  Audiência do orçamento ....................... photo-1777264935754-aa53096c2d68
+exemplo-10.jpg  Transporte escolar rural ..................... photo-1726242839974-36cee4ad0a7e
+exemplo-11.jpg  Período de chuvas ............................ photo-1761252987176-c450c43f5cbb
+exemplo-12.jpg  Título de eleitor ............................ photo-1494172961521-33799ddd43a5
+exemplo-13.jpg  Doação de sangue ............................. photo-1615461066159-fea0960485d5
+exemplo-14.jpg  Festival gastronômico ........................ photo-1519708227418-c8fd9a32b7a2
+exemplo-15.jpg  Biblioteca ................................... photo-1777896193454-8b4863264f0b
+exemplo-16.jpg  Previsão do tempo ............................ photo-1751889188945-f15e42becd73
+exemplo-17.jpg  Natação gratuita ............................. photo-1778145214610-9f3a5efd5760
+exemplo-18.jpg  Temporada de pesca ........................... photo-1621080776462-45b3a2087094
+exemplo-19.jpg  Olimpíada de matemática ...................... photo-1758685848204-a170e78f1507
+exemplo-20.jpg  Natal na praça ............................... photo-1573757747798-62adbde0f981
